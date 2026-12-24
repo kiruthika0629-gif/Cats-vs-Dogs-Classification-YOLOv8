@@ -110,3 +110,9 @@ test dataset.
 
 The model also correctly classified the individual
 cat and dog sample images with high confidence.
+
+
+<img width="797" height="562" alt="image" src="https://github.com/user-attachments/assets/5d8cb5b6-0e22-4a64-815c-bab08aa3dfd6" />
+<img width="681" height="573" alt="image" src="https://github.com/user-attachments/assets/db482ed6-da11-4edf-9c1f-a9106fd1a61a" />
+
+
