@@ -1,4 +1,4 @@
- Cats vs Dogs Image Classification using YOLOv8
+ # Cats vs Dogs Image Classification using YOLOv8
 
 # Project Overview
 
